@@ -41,11 +41,11 @@ uv run contributor-network fetch
 uv run contributor-network build --directory public/data
 ```
 
-The weekly `Build data` GitHub Action does this automatically and opens a PR.
+The `Build data` GitHub Action does this and opens a PR. Its weekly schedule has been disabled; run it manually from the Actions tab ("Run workflow") when you want to refresh.
 
 ## Bump upstream
 
-The `Bump upstream contributor-network` workflow runs weekly and opens a PR when upstream `main` advances. To bump manually:
+The `Bump upstream contributor-network` workflow opens a PR when upstream `main` advances. Its weekly schedule has been disabled; trigger it manually from the Actions tab, or bump locally:
 
 ```sh
 scripts/bump-upstream.sh
